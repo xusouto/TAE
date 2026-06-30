@@ -1,0 +1,2424 @@
+{
+   "basis_gates": [
+      "r",
+      "cz"
+   ],
+   "Qubits": {
+      "q[0]": {
+         "T1 (s)": 4.3767276541520826e-05,
+         "T2 (s)": 1.8221271866082263e-05,
+         "Drive Frequency (Hz)": 4.815073597111181,
+         "Measuring frequency (Hz)": 0,
+         "Readout duration (s)": 1.3e-06,
+         "Readout fidelity (RB)": 0.99,
+         "Fidelity readout": 0.99,
+         "T1 error (s)": 1.7898887584118906e-06,
+         "T2 error (s)": 1.017108546816012e-06
+      },
+      "q[1]": {
+         "T1 (s)": 3.3399461202979185e-05,
+         "T2 (s)": 2.4269690566452347e-05,
+         "Drive Frequency (Hz)": 4.815073597111181,
+         "Measuring frequency (Hz)": 0,
+         "Readout duration (s)": 1.3e-06,
+         "Readout fidelity (RB)": 0.99165,
+         "Fidelity readout": 0.99165,
+         "T1 error (s)": 1.0955605357555742e-05,
+         "T2 error (s)": 1.657866974591974e-06
+      },
+      "q[2]": {
+         "T1 (s)": 4.3811334168667894e-05,
+         "T2 (s)": 4.7191818439222335e-05,
+         "Drive Frequency (Hz)": 4.815073597111181,
+         "Measuring frequency (Hz)": 0,
+         "Readout duration (s)": 1.3e-06,
+         "Readout fidelity (RB)": 0.97495,
+         "Fidelity readout": 0.97495,
+         "T1 error (s)": 3.021244219636705e-06,
+         "T2 error (s)": 4.839987877564208e-06
+      },
+      "q[3]": {
+         "T1 (s)": 4.955978969193251e-05,
+         "T2 (s)": 1.3057866052472578e-05,
+         "Drive Frequency (Hz)": 4.815073597111181,
+         "Measuring frequency (Hz)": 0,
+         "Readout duration (s)": 1.3e-06,
+         "Readout fidelity (RB)": 0.98645,
+         "Fidelity readout": 0.98645,
+         "T1 error (s)": 2.6487624701729345e-06,
+         "T2 error (s)": 7.282111469510391e-07
+      },
+      "q[4]": {
+         "T1 (s)": 5.002986752879154e-05,
+         "T2 (s)": 2.874946983018421e-05,
+         "Drive Frequency (Hz)": 4.815073597111181,
+         "Measuring frequency (Hz)": 0,
+         "Readout duration (s)": 1.3e-06,
+         "Readout fidelity (RB)": 0.9876,
+         "Fidelity readout": 0.9876,
+         "T1 error (s)": 1.713763945138286e-06,
+         "T2 error (s)": 1.8742257308909691e-06
+      },
+      "q[5]": {
+         "T1 (s)": 4.085035329844234e-05,
+         "T2 (s)": 1.377753294655353e-05,
+         "Drive Frequency (Hz)": 4.815073597111181,
+         "Measuring frequency (Hz)": 0,
+         "Readout duration (s)": 1.3e-06,
+         "Readout fidelity (RB)": 0.99,
+         "Fidelity readout": 0.99,
+         "T1 error (s)": 4.421461129993498e-06,
+         "T2 error (s)": 7.709459629744308e-07
+      },
+      "q[6]": {
+         "T1 (s)": 6.300567673565559e-05,
+         "T2 (s)": 2.1981530191789552e-05,
+         "Drive Frequency (Hz)": 4.815073597111181,
+         "Measuring frequency (Hz)": 0,
+         "Readout duration (s)": 1.3e-06,
+         "Readout fidelity (RB)": 0.98775,
+         "Fidelity readout": 0.98775,
+         "T1 error (s)": 3.1515376067511607e-06,
+         "T2 error (s)": 1.4323910412877928e-06
+      },
+      "q[7]": {
+         "T1 (s)": 6.936768547045952e-05,
+         "T2 (s)": 5.5805850205382976e-05,
+         "Drive Frequency (Hz)": 4.815073597111181,
+         "Measuring frequency (Hz)": 0,
+         "Readout duration (s)": 1.3e-06,
+         "Readout fidelity (RB)": 0.9878,
+         "Fidelity readout": 0.9878,
+         "T1 error (s)": 3.189821125708372e-06,
+         "T2 error (s)": 4.198406618286416e-06
+      },
+      "q[8]": {
+         "T1 (s)": 4.339574904191488e-05,
+         "T2 (s)": 4.964179903952388e-06,
+         "Drive Frequency (Hz)": 4.815073597111181,
+         "Measuring frequency (Hz)": 0,
+         "Readout duration (s)": 1.3e-06,
+         "Readout fidelity (RB)": 0.98905,
+         "Fidelity readout": 0.98905,
+         "T1 error (s)": 2.9081242570500604e-06,
+         "T2 error (s)": 5.017060086724194e-07
+      },
+      "q[9]": {
+         "T1 (s)": 5.1518187340812165e-05,
+         "T2 (s)": 6.113534680168538e-05,
+         "Drive Frequency (Hz)": 4.815073597111181,
+         "Measuring frequency (Hz)": 0,
+         "Readout duration (s)": 1.3e-06,
+         "Readout fidelity (RB)": 0.98355,
+         "Fidelity readout": 0.98355,
+         "T1 error (s)": 5.704671151499474e-06,
+         "T2 error (s)": 4.290647803921277e-06
+      },
+      "q[10]": {
+         "T1 (s)": 2.0433247497506707e-05,
+         "T2 (s)": 1.3633230445275251e-05,
+         "Drive Frequency (Hz)": 4.815073597111181,
+         "Measuring frequency (Hz)": 0,
+         "Readout duration (s)": 1.3e-06,
+         "Readout fidelity (RB)": 0.9918,
+         "Fidelity readout": 0.9918,
+         "T1 error (s)": 1.0920957780453635e-06,
+         "T2 error (s)": 8.062866361908502e-07
+      },
+      "q[11]": {
+         "T1 (s)": 6.206510635108826e-05,
+         "T2 (s)": 1.930764775595379e-05,
+         "Drive Frequency (Hz)": 4.815073597111181,
+         "Measuring frequency (Hz)": 0,
+         "Readout duration (s)": 1.3e-06,
+         "Readout fidelity (RB)": 0.98865,
+         "Fidelity readout": 0.98865,
+         "T1 error (s)": 4.163255708662311e-06,
+         "T2 error (s)": 9.59019751984485e-07
+      },
+      "q[12]": {
+         "T1 (s)": 5.183875613423653e-05,
+         "T2 (s)": 1.455090468214271e-05,
+         "Drive Frequency (Hz)": 4.815073597111181,
+         "Measuring frequency (Hz)": 0,
+         "Readout duration (s)": 1.3e-06,
+         "Readout fidelity (RB)": 0.99115,
+         "Fidelity readout": 0.99115,
+         "T1 error (s)": 3.867591082943472e-06,
+         "T2 error (s)": 8.524320077331221e-07
+      },
+      "q[13]": {
+         "T1 (s)": 4.644473328706362e-05,
+         "T2 (s)": 1.4681604463630978e-05,
+         "Drive Frequency (Hz)": 4.815073597111181,
+         "Measuring frequency (Hz)": 0,
+         "Readout duration (s)": 1.3e-06,
+         "Readout fidelity (RB)": 0.9907,
+         "Fidelity readout": 0.9907,
+         "T1 error (s)": 5.007657681020964e-06,
+         "T2 error (s)": 6.455762326620821e-07
+      },
+      "q[14]": {
+         "T1 (s)": 4.3247390660815825e-05,
+         "T2 (s)": 2.510598065169712e-05,
+         "Drive Frequency (Hz)": 4.815073597111181,
+         "Measuring frequency (Hz)": 0,
+         "Readout duration (s)": 1.3e-06,
+         "Readout fidelity (RB)": 0.97555,
+         "Fidelity readout": 0.97555,
+         "T1 error (s)": 6.225989219390022e-06,
+         "T2 error (s)": 1.23117082564525e-06
+      },
+      "q[15]": {
+         "T1 (s)": 4.950692811493972e-05,
+         "T2 (s)": 9.074037961654904e-06,
+         "Drive Frequency (Hz)": 4.815073597111181,
+         "Measuring frequency (Hz)": 0,
+         "Readout duration (s)": 1.3e-06,
+         "Readout fidelity (RB)": 0.9939,
+         "Fidelity readout": 0.9939,
+         "T1 error (s)": 3.5166082220340773e-06,
+         "T2 error (s)": 4.315025786276534e-07
+      },
+      "q[16]": {
+         "T1 (s)": 4.300318500412593e-05,
+         "T2 (s)": 1.5799532317615828e-05,
+         "Drive Frequency (Hz)": 4.815073597111181,
+         "Measuring frequency (Hz)": 0,
+         "Readout duration (s)": 1.3e-06,
+         "Readout fidelity (RB)": 0.9853,
+         "Fidelity readout": 0.9853,
+         "T1 error (s)": 3.1483840804403712e-06,
+         "T2 error (s)": 7.397161500621598e-07
+      },
+      "q[17]": {
+         "T1 (s)": 4.1524148600968855e-05,
+         "T2 (s)": 1.776745391602992e-05,
+         "Drive Frequency (Hz)": 4.815073597111181,
+         "Measuring frequency (Hz)": 0,
+         "Readout duration (s)": 1.3e-06,
+         "Readout fidelity (RB)": 0.98165,
+         "Fidelity readout": 0.98165,
+         "T1 error (s)": 2.1622119785663917e-06,
+         "T2 error (s)": 1.2569958327389826e-06
+      },
+      "q[18]": {
+         "T1 (s)": 5.7686376615215694e-05,
+         "T2 (s)": 2.7200622162290996e-05,
+         "Drive Frequency (Hz)": 4.815073597111181,
+         "Measuring frequency (Hz)": 0,
+         "Readout duration (s)": 1.3e-06,
+         "Readout fidelity (RB)": 0.9778,
+         "Fidelity readout": 0.9778,
+         "T1 error (s)": 6.3038400467240195e-06,
+         "T2 error (s)": 2.052656132331139e-06
+      },
+      "q[19]": {
+         "T1 (s)": 5.6464374936895e-05,
+         "T2 (s)": 1.4773123528005322e-05,
+         "Drive Frequency (Hz)": 4.815073597111181,
+         "Measuring frequency (Hz)": 0,
+         "Readout duration (s)": 1.3e-06,
+         "Readout fidelity (RB)": 0.98915,
+         "Fidelity readout": 0.98915,
+         "T1 error (s)": 8.780468013521262e-06,
+         "T2 error (s)": 8.290553937556196e-07
+      },
+      "q[20]": {
+         "T1 (s)": 5.042028412996287e-05,
+         "T2 (s)": null,
+         "Drive Frequency (Hz)": 4.815073597111181,
+         "Measuring frequency (Hz)": 0,
+         "Readout duration (s)": 1.3e-06,
+         "Readout fidelity (RB)": 0.94965,
+         "Fidelity readout": 0.94965,
+         "T1 error (s)": 3.657137592444537e-06,
+         "T2 error (s)": null
+      },
+      "q[21]": {
+         "T1 (s)": 4.4596843382025416e-05,
+         "T2 (s)": 1.4398818971473498e-05,
+         "Drive Frequency (Hz)": 4.815073597111181,
+         "Measuring frequency (Hz)": 0,
+         "Readout duration (s)": 1.3e-06,
+         "Readout fidelity (RB)": 0.98405,
+         "Fidelity readout": 0.98405,
+         "T1 error (s)": 3.0590512329662115e-06,
+         "T2 error (s)": 8.338751505975132e-07
+      },
+      "q[22]": {
+         "T1 (s)": 5.326569296230547e-05,
+         "T2 (s)": 2.6742715222884995e-05,
+         "Drive Frequency (Hz)": 4.815073597111181,
+         "Measuring frequency (Hz)": 0,
+         "Readout duration (s)": 1.3e-06,
+         "Readout fidelity (RB)": 0.99245,
+         "Fidelity readout": 0.99245,
+         "T1 error (s)": 4.8290477878422935e-06,
+         "T2 error (s)": 1.320958580319399e-06
+      },
+      "q[23]": {
+         "T1 (s)": 4.690192100980104e-05,
+         "T2 (s)": 2.6967754180274826e-05,
+         "Drive Frequency (Hz)": 4.815073597111181,
+         "Measuring frequency (Hz)": 0,
+         "Readout duration (s)": 1.3e-06,
+         "Readout fidelity (RB)": 0.98455,
+         "Fidelity readout": 0.98455,
+         "T1 error (s)": 4.110527642787601e-06,
+         "T2 error (s)": 1.2943623437420283e-06
+      },
+      "q[24]": {
+         "T1 (s)": 5.132852677067807e-05,
+         "T2 (s)": 1.9636990401449308e-05,
+         "Drive Frequency (Hz)": 4.815073597111181,
+         "Measuring frequency (Hz)": 0,
+         "Readout duration (s)": 1.3e-06,
+         "Readout fidelity (RB)": 0.9932,
+         "Fidelity readout": 0.9932,
+         "T1 error (s)": 3.1564861324615142e-06,
+         "T2 error (s)": 1.0375306870083965e-06
+      },
+      "q[25]": {
+         "T1 (s)": 5.5341675945650416e-05,
+         "T2 (s)": 9.090817637893732e-06,
+         "Drive Frequency (Hz)": 4.815073597111181,
+         "Measuring frequency (Hz)": 0,
+         "Readout duration (s)": 1.3e-06,
+         "Readout fidelity (RB)": 0.98015,
+         "Fidelity readout": 0.98015,
+         "T1 error (s)": 6.405056732552891e-06,
+         "T2 error (s)": 5.054687671035517e-07
+      },
+      "q[26]": {
+         "T1 (s)": 6.373639557316446e-05,
+         "T2 (s)": 1.0972418014476958e-05,
+         "Drive Frequency (Hz)": 4.815073597111181,
+         "Measuring frequency (Hz)": 0,
+         "Readout duration (s)": 1.3e-06,
+         "Readout fidelity (RB)": 0.9835,
+         "Fidelity readout": 0.9835,
+         "T1 error (s)": 3.317014497553318e-06,
+         "T2 error (s)": 5.341404586059782e-07
+      },
+      "q[27]": {
+         "T1 (s)": 1.7594408897826132e-05,
+         "T2 (s)": null,
+         "Drive Frequency (Hz)": 4.815073597111181,
+         "Measuring frequency (Hz)": 0,
+         "Readout duration (s)": 1.3e-06,
+         "Readout fidelity (RB)": 0.83975,
+         "Fidelity readout": 0.83975,
+         "T1 error (s)": 1.0286212884984523e-06,
+         "T2 error (s)": null
+      },
+      "q[28]": {
+         "T1 (s)": 5.6582292413090345e-05,
+         "T2 (s)": 1.367438712456743e-05,
+         "Drive Frequency (Hz)": 4.815073597111181,
+         "Measuring frequency (Hz)": 0,
+         "Readout duration (s)": 1.3e-06,
+         "Readout fidelity (RB)": 0.9861,
+         "Fidelity readout": 0.9861,
+         "T1 error (s)": 3.0162328567214343e-06,
+         "T2 error (s)": 8.711406679945193e-07
+      },
+      "q[29]": {
+         "T1 (s)": 5.236754574811891e-05,
+         "T2 (s)": 5.112101038470581e-05,
+         "Drive Frequency (Hz)": 4.815073597111181,
+         "Measuring frequency (Hz)": 0,
+         "Readout duration (s)": 1.3e-06,
+         "Readout fidelity (RB)": 0.991,
+         "Fidelity readout": 0.991,
+         "T1 error (s)": 3.7378350111253377e-06,
+         "T2 error (s)": 3.6249866189815337e-06
+      },
+      "q[30]": {
+         "T1 (s)": 4.186669229249637e-05,
+         "T2 (s)": 1.241115910186056e-05,
+         "Drive Frequency (Hz)": 4.815073597111181,
+         "Measuring frequency (Hz)": 0,
+         "Readout duration (s)": 1.3e-06,
+         "Readout fidelity (RB)": 0.97395,
+         "Fidelity readout": 0.97395,
+         "T1 error (s)": 2.150785480805552e-06,
+         "T2 error (s)": 2.2973681359465195e-06
+      },
+      "q[31]": {
+         "T1 (s)": 3.207493711556224e-05,
+         "T2 (s)": 1.675925209847645e-05,
+         "Drive Frequency (Hz)": 4.815073597111181,
+         "Measuring frequency (Hz)": 0,
+         "Readout duration (s)": 1.3e-06,
+         "Readout fidelity (RB)": 0.9225,
+         "Fidelity readout": 0.9225,
+         "T1 error (s)": 1.6387010263676851e-06,
+         "T2 error (s)": 1.0112295889015947e-06
+      },
+      "q[32]": {
+         "T1 (s)": 5.7909557358361264e-05,
+         "T2 (s)": 8.583068137230157e-06,
+         "Drive Frequency (Hz)": 4.815073597111181,
+         "Measuring frequency (Hz)": 0,
+         "Readout duration (s)": 1.3e-06,
+         "Readout fidelity (RB)": 0.98945,
+         "Fidelity readout": 0.98945,
+         "T1 error (s)": 2.612042714547593e-06,
+         "T2 error (s)": 5.217841950991599e-07
+      },
+      "q[33]": {
+         "T1 (s)": 6.1033498776776374e-05,
+         "T2 (s)": 8.178981379078747e-06,
+         "Drive Frequency (Hz)": 4.815073597111181,
+         "Measuring frequency (Hz)": 0,
+         "Readout duration (s)": 1.3e-06,
+         "Readout fidelity (RB)": 0.98495,
+         "Fidelity readout": 0.98495,
+         "T1 error (s)": 3.666515261959455e-06,
+         "T2 error (s)": 2.8798261838965573e-07
+      },
+      "q[34]": {
+         "T1 (s)": 3.896317062672746e-05,
+         "T2 (s)": 1.5290799944840584e-05,
+         "Drive Frequency (Hz)": 4.815073597111181,
+         "Measuring frequency (Hz)": 0,
+         "Readout duration (s)": 1.3e-06,
+         "Readout fidelity (RB)": 0.93295,
+         "Fidelity readout": 0.93295,
+         "T1 error (s)": 4.495798935584724e-06,
+         "T2 error (s)": 6.028664656552269e-07
+      },
+      "q[35]": {
+         "T1 (s)": 4.074507791518946e-05,
+         "T2 (s)": 8.093116437384737e-06,
+         "Drive Frequency (Hz)": 4.815073597111181,
+         "Measuring frequency (Hz)": 0,
+         "Readout duration (s)": 1.3e-06,
+         "Readout fidelity (RB)": 0.98175,
+         "Fidelity readout": 0.98175,
+         "T1 error (s)": 2.178825660820047e-06,
+         "T2 error (s)": 4.5546285167890866e-07
+      },
+      "q[36]": {
+         "T1 (s)": 6.627133942612055e-05,
+         "T2 (s)": 1.5315479241068764e-05,
+         "Drive Frequency (Hz)": 4.815073597111181,
+         "Measuring frequency (Hz)": 0,
+         "Readout duration (s)": 1.3e-06,
+         "Readout fidelity (RB)": 0.99,
+         "Fidelity readout": 0.99,
+         "T1 error (s)": 4.044520445581694e-06,
+         "T2 error (s)": 1.6273640420916188e-06
+      },
+      "q[37]": {
+         "T1 (s)": 6.016543862231628e-05,
+         "T2 (s)": 9.60806262798711e-06,
+         "Drive Frequency (Hz)": 4.815073597111181,
+         "Measuring frequency (Hz)": 0,
+         "Readout duration (s)": 1.3e-06,
+         "Readout fidelity (RB)": 0.98265,
+         "Fidelity readout": 0.98265,
+         "T1 error (s)": 1.2596637682964602e-05,
+         "T2 error (s)": 9.459884501484964e-07
+      },
+      "q[38]": {
+         "T1 (s)": 7.675277676668347e-05,
+         "T2 (s)": 3.891029577073684e-05,
+         "Drive Frequency (Hz)": 4.815073597111181,
+         "Measuring frequency (Hz)": 0,
+         "Readout duration (s)": 1.3e-06,
+         "Readout fidelity (RB)": 0.99045,
+         "Fidelity readout": 0.99045,
+         "T1 error (s)": 4.468990330526147e-06,
+         "T2 error (s)": 2.3679666841061873e-06
+      },
+      "q[39]": {
+         "T1 (s)": 1.6320209833230733e-05,
+         "T2 (s)": 1.2627134495129495e-05,
+         "Drive Frequency (Hz)": 4.815073597111181,
+         "Measuring frequency (Hz)": 0,
+         "Readout duration (s)": 1.3e-06,
+         "Readout fidelity (RB)": 0.9902,
+         "Fidelity readout": 0.9902,
+         "T1 error (s)": 2.4648415119526224e-06,
+         "T2 error (s)": 6.743997885160464e-07
+      },
+      "q[40]": {
+         "T1 (s)": 2.7760671825392378e-05,
+         "T2 (s)": 1.7323841339741854e-06,
+         "Drive Frequency (Hz)": 4.815073597111181,
+         "Measuring frequency (Hz)": 0,
+         "Readout duration (s)": 1.3e-06,
+         "Readout fidelity (RB)": 0.98725,
+         "Fidelity readout": 0.98725,
+         "T1 error (s)": 1.2981308353070525e-06,
+         "T2 error (s)": 9.791476436927749e-08
+      },
+      "q[41]": {
+         "T1 (s)": 5.1011359883785245e-05,
+         "T2 (s)": 1.792914414271448e-05,
+         "Drive Frequency (Hz)": 4.815073597111181,
+         "Measuring frequency (Hz)": 0,
+         "Readout duration (s)": 1.3e-06,
+         "Readout fidelity (RB)": 0.97435,
+         "Fidelity readout": 0.97435,
+         "T1 error (s)": 4.2144034074352005e-06,
+         "T2 error (s)": 7.431156823868961e-07
+      },
+      "q[42]": {
+         "T1 (s)": null,
+         "T2 (s)": 7.148125259054218e-06,
+         "Drive Frequency (Hz)": 4.815073597111181,
+         "Measuring frequency (Hz)": 0,
+         "Readout duration (s)": 1.3e-06,
+         "Readout fidelity (RB)": 0.9787,
+         "Fidelity readout": 0.9787,
+         "T1 error (s)": null,
+         "T2 error (s)": 3.596694398510323e-06
+      },
+      "q[43]": {
+         "T1 (s)": 5.777315672621771e-05,
+         "T2 (s)": 3.618588709496101e-05,
+         "Drive Frequency (Hz)": 4.815073597111181,
+         "Measuring frequency (Hz)": 0,
+         "Readout duration (s)": 1.3e-06,
+         "Readout fidelity (RB)": 0.98165,
+         "Fidelity readout": 0.98165,
+         "T1 error (s)": 3.5694347734525387e-06,
+         "T2 error (s)": 2.0298175974777658e-06
+      },
+      "q[44]": {
+         "T1 (s)": 3.9498523919745824e-05,
+         "T2 (s)": 1.2428137196815896e-05,
+         "Drive Frequency (Hz)": 4.815073597111181,
+         "Measuring frequency (Hz)": 0,
+         "Readout duration (s)": 1.3e-06,
+         "Readout fidelity (RB)": 0.99065,
+         "Fidelity readout": 0.99065,
+         "T1 error (s)": 2.5120419948562194e-06,
+         "T2 error (s)": 5.778792131269384e-07
+      },
+      "q[45]": {
+         "T1 (s)": 3.204281541710119e-05,
+         "T2 (s)": null,
+         "Drive Frequency (Hz)": 4.815073597111181,
+         "Measuring frequency (Hz)": 0,
+         "Readout duration (s)": 1.3e-06,
+         "Readout fidelity (RB)": 0.9023,
+         "Fidelity readout": 0.9023,
+         "T1 error (s)": 1.805089098611292e-06,
+         "T2 error (s)": null
+      },
+      "q[46]": {
+         "T1 (s)": 5.990505793023396e-05,
+         "T2 (s)": 2.3997637243034163e-05,
+         "Drive Frequency (Hz)": 4.815073597111181,
+         "Measuring frequency (Hz)": 0,
+         "Readout duration (s)": 1.3e-06,
+         "Readout fidelity (RB)": 0.9808,
+         "Fidelity readout": 0.9808,
+         "T1 error (s)": 4.265796624761844e-06,
+         "T2 error (s)": 9.315815647663922e-07
+      },
+      "q[47]": {
+         "T1 (s)": 5.52516676503625e-05,
+         "T2 (s)": 5.873734658210228e-06,
+         "Drive Frequency (Hz)": 4.815073597111181,
+         "Measuring frequency (Hz)": 0,
+         "Readout duration (s)": 1.3e-06,
+         "Readout fidelity (RB)": 0.98615,
+         "Fidelity readout": 0.98615,
+         "T1 error (s)": 5.727622706803441e-06,
+         "T2 error (s)": 3.20456360385601e-07
+      },
+      "q[48]": {
+         "T1 (s)": 6.488485482560705e-05,
+         "T2 (s)": 1.6952797223912695e-05,
+         "Drive Frequency (Hz)": 4.815073597111181,
+         "Measuring frequency (Hz)": 0,
+         "Readout duration (s)": 1.3e-06,
+         "Readout fidelity (RB)": 0.98595,
+         "Fidelity readout": 0.98595,
+         "T1 error (s)": 4.6828475665178025e-06,
+         "T2 error (s)": 1.2818615394522695e-06
+      },
+      "q[49]": {
+         "T1 (s)": 3.637269620359282e-05,
+         "T2 (s)": 2.2516398257806185e-05,
+         "Drive Frequency (Hz)": 4.815073597111181,
+         "Measuring frequency (Hz)": 0,
+         "Readout duration (s)": 1.3e-06,
+         "Readout fidelity (RB)": 0.97955,
+         "Fidelity readout": 0.97955,
+         "T1 error (s)": 3.989777198213317e-06,
+         "T2 error (s)": 5.683273167457894e-06
+      },
+      "q[50]": {
+         "T1 (s)": 3.662984561304278e-05,
+         "T2 (s)": 2.99791755276792e-05,
+         "Drive Frequency (Hz)": 4.815073597111181,
+         "Measuring frequency (Hz)": 0,
+         "Readout duration (s)": 1.3e-06,
+         "Readout fidelity (RB)": 0.98625,
+         "Fidelity readout": 0.98625,
+         "T1 error (s)": 7.132697831001535e-06,
+         "T2 error (s)": 3.364673825798546e-06
+      },
+      "q[51]": {
+         "T1 (s)": 6.276441952497822e-05,
+         "T2 (s)": 2.0941861155440632e-05,
+         "Drive Frequency (Hz)": 4.815073597111181,
+         "Measuring frequency (Hz)": 0,
+         "Readout duration (s)": 1.3e-06,
+         "Readout fidelity (RB)": 0.98975,
+         "Fidelity readout": 0.98975,
+         "T1 error (s)": 1.0599524775090402e-05,
+         "T2 error (s)": 1.1736834999684048e-06
+      },
+      "q[52]": {
+         "T1 (s)": 6.768226471808816e-05,
+         "T2 (s)": 1.7121933827088452e-05,
+         "Drive Frequency (Hz)": 4.815073597111181,
+         "Measuring frequency (Hz)": 0,
+         "Readout duration (s)": 1.3e-06,
+         "Readout fidelity (RB)": 0.9883,
+         "Fidelity readout": 0.9883,
+         "T1 error (s)": 3.4470040536698675e-06,
+         "T2 error (s)": 1.1229743019709542e-06
+      },
+      "q[53]": {
+         "T1 (s)": 7.507809657687585e-05,
+         "T2 (s)": 1.593452472342799e-05,
+         "Drive Frequency (Hz)": 4.815073597111181,
+         "Measuring frequency (Hz)": 0,
+         "Readout duration (s)": 1.3e-06,
+         "Readout fidelity (RB)": 0.9764,
+         "Fidelity readout": 0.9764,
+         "T1 error (s)": 7.955324799666381e-06,
+         "T2 error (s)": 5.614902742929908e-07
+      }
+   },
+   "Q1Gates": {
+      "q[0]": {
+         "R": {
+            "Gate duration (s)": 1e-08,
+            "Fidelity(RB)": 0.9996598018826194,
+            "Fidelity error": 0.000340198117380619
+         }
+      },
+      "q[1]": {
+         "R": {
+            "Gate duration (s)": 1e-08,
+            "Fidelity(RB)": 0.999705673714378,
+            "Fidelity error": 0.00029432628562198193
+         }
+      },
+      "q[2]": {
+         "R": {
+            "Gate duration (s)": 1e-08,
+            "Fidelity(RB)": 0.9996820305249554,
+            "Fidelity error": 0.0003179694750445883
+         }
+      },
+      "q[3]": {
+         "R": {
+            "Gate duration (s)": 1e-08,
+            "Fidelity(RB)": 0.9995242906994752,
+            "Fidelity error": 0.00047570930052476257
+         }
+      },
+      "q[4]": {
+         "R": {
+            "Gate duration (s)": 1e-08,
+            "Fidelity(RB)": 0.9997392813983892,
+            "Fidelity error": 0.00026071860161080984
+         }
+      },
+      "q[5]": {
+         "R": {
+            "Gate duration (s)": 1e-08,
+            "Fidelity(RB)": 0.9996659352849756,
+            "Fidelity error": 0.00033406471502439583
+         }
+      },
+      "q[6]": {
+         "R": {
+            "Gate duration (s)": 1e-08,
+            "Fidelity(RB)": 0.9995089275189992,
+            "Fidelity error": 0.000491072481000776
+         }
+      },
+      "q[7]": {
+         "R": {
+            "Gate duration (s)": 1e-08,
+            "Fidelity(RB)": 0.9996234362807812,
+            "Fidelity error": 0.00037656371921879206
+         }
+      },
+      "q[8]": {
+         "R": {
+            "Gate duration (s)": 1e-08,
+            "Fidelity(RB)": 0.996458590922783,
+            "Fidelity error": 0.003541409077217006
+         }
+      },
+      "q[9]": {
+         "R": {
+            "Gate duration (s)": 1e-08,
+            "Fidelity(RB)": 0.9997139471236896,
+            "Fidelity error": 0.00028605287631044973
+         }
+      },
+      "q[10]": {
+         "R": {
+            "Gate duration (s)": 1e-08,
+            "Fidelity(RB)": 0.999506957825778,
+            "Fidelity error": 0.0004930421742219693
+         }
+      },
+      "q[11]": {
+         "R": {
+            "Gate duration (s)": 1e-08,
+            "Fidelity(RB)": 0.999765613189273,
+            "Fidelity error": 0.00023438681072696088
+         }
+      },
+      "q[12]": {
+         "R": {
+            "Gate duration (s)": 1e-08,
+            "Fidelity(RB)": 0.9995981247419874,
+            "Fidelity error": 0.00040187525801260726
+         }
+      },
+      "q[13]": {
+         "R": {
+            "Gate duration (s)": 1e-08,
+            "Fidelity(RB)": 0.9996014896978684,
+            "Fidelity error": 0.0003985103021315606
+         }
+      },
+      "q[14]": {
+         "R": {
+            "Gate duration (s)": 1e-08,
+            "Fidelity(RB)": 0.99957984284787,
+            "Fidelity error": 0.00042015715212995186
+         }
+      },
+      "q[15]": {
+         "R": {
+            "Gate duration (s)": 1e-08,
+            "Fidelity(RB)": 0.9995890164141874,
+            "Fidelity error": 0.00041098358581259653
+         }
+      },
+      "q[16]": {
+         "R": {
+            "Gate duration (s)": 1e-08,
+            "Fidelity(RB)": 0.9993070243106312,
+            "Fidelity error": 0.0006929756893687689
+         }
+      },
+      "q[17]": {
+         "R": {
+            "Gate duration (s)": 1e-08,
+            "Fidelity(RB)": 0.9994221380105534,
+            "Fidelity error": 0.0005778619894466486
+         }
+      },
+      "q[18]": {
+         "R": {
+            "Gate duration (s)": 1e-08,
+            "Fidelity(RB)": 0.9976764627145148,
+            "Fidelity error": 0.0023235372854851777
+         }
+      },
+      "q[19]": {
+         "R": {
+            "Gate duration (s)": 1e-08,
+            "Fidelity(RB)": 0.9996268742134716,
+            "Fidelity error": 0.00037312578652837214
+         }
+      },
+      "q[20]": {
+         "R": {
+            "Gate duration (s)": 1e-08,
+            "Fidelity(RB)": 0.9997093154048488,
+            "Fidelity error": 0.0002906845951512471
+         }
+      },
+      "q[21]": {
+         "R": {
+            "Gate duration (s)": 1e-08,
+            "Fidelity(RB)": 0.99952644903163,
+            "Fidelity error": 0.00047355096836998456
+         }
+      },
+      "q[22]": {
+         "R": {
+            "Gate duration (s)": 1e-08,
+            "Fidelity(RB)": 0.9996773813095112,
+            "Fidelity error": 0.000322618690488774
+         }
+      },
+      "q[23]": {
+         "R": {
+            "Gate duration (s)": 1e-08,
+            "Fidelity(RB)": 0.9996914406736452,
+            "Fidelity error": 0.0003085593263547626
+         }
+      },
+      "q[24]": {
+         "R": {
+            "Gate duration (s)": 1e-08,
+            "Fidelity(RB)": 0.9996336349844032,
+            "Fidelity error": 0.00036636501559683676
+         }
+      },
+      "q[25]": {
+         "R": {
+            "Gate duration (s)": 1e-08,
+            "Fidelity(RB)": 0.9972945031758558,
+            "Fidelity error": 0.0027054968241442268
+         }
+      },
+      "q[26]": {
+         "R": {
+            "Gate duration (s)": 1e-08,
+            "Fidelity(RB)": 0.999637239373377,
+            "Fidelity error": 0.00036276062662299324
+         }
+      },
+      "q[27]": {
+         "R": {
+            "Gate duration (s)": 1e-08,
+            "Fidelity(RB)": 0.9993391983702816,
+            "Fidelity error": 0.0006608016297183772
+         }
+      },
+      "q[28]": {
+         "R": {
+            "Gate duration (s)": 1e-08,
+            "Fidelity(RB)": 0.9995673286103732,
+            "Fidelity error": 0.0004326713896267709
+         }
+      },
+      "q[29]": {
+         "R": {
+            "Gate duration (s)": 1e-08,
+            "Fidelity(RB)": 0.9996081539600796,
+            "Fidelity error": 0.0003918460399203738
+         }
+      },
+      "q[30]": {
+         "R": {
+            "Gate duration (s)": 1e-08,
+            "Fidelity(RB)": 0.9987428815128568,
+            "Fidelity error": 0.0012571184871431607
+         }
+      },
+      "q[31]": {
+         "R": {
+            "Gate duration (s)": 1e-08,
+            "Fidelity(RB)": 0.9993398768316994,
+            "Fidelity error": 0.0006601231683005526
+         }
+      },
+      "q[32]": {
+         "R": {
+            "Gate duration (s)": 1e-08,
+            "Fidelity(RB)": 0.9997200292677608,
+            "Fidelity error": 0.00027997073223917646
+         }
+      },
+      "q[33]": {
+         "R": {
+            "Gate duration (s)": 1e-08,
+            "Fidelity(RB)": 0.9996571949485602,
+            "Fidelity error": 0.00034280505143979845
+         }
+      },
+      "q[34]": {
+         "R": {
+            "Gate duration (s)": 1e-08,
+            "Fidelity(RB)": 0.999328449430439,
+            "Fidelity error": 0.0006715505695610302
+         }
+      },
+      "q[35]": {
+         "R": {
+            "Gate duration (s)": 1e-08,
+            "Fidelity(RB)": 0.999592324624314,
+            "Fidelity error": 0.00040767537568597856
+         }
+      },
+      "q[36]": {
+         "R": {
+            "Gate duration (s)": 1e-08,
+            "Fidelity(RB)": 0.9994016212266582,
+            "Fidelity error": 0.00059837877334179
+         }
+      },
+      "q[37]": {
+         "R": {
+            "Gate duration (s)": 1e-08,
+            "Fidelity(RB)": 0.999423632097214,
+            "Fidelity error": 0.0005763679027860347
+         }
+      },
+      "q[38]": {
+         "R": {
+            "Gate duration (s)": 1e-08,
+            "Fidelity(RB)": 0.9998134741962306,
+            "Fidelity error": 0.00018652580376943284
+         }
+      },
+      "q[39]": {
+         "R": {
+            "Gate duration (s)": 1e-08,
+            "Fidelity(RB)": 0.9992227301883972,
+            "Fidelity error": 0.0007772698116027543
+         }
+      },
+      "q[40]": {
+         "R": {
+            "Gate duration (s)": 1e-08,
+            "Fidelity(RB)": 0.998738941819816,
+            "Fidelity error": 0.0012610581801839604
+         }
+      },
+      "q[41]": {
+         "R": {
+            "Gate duration (s)": 1e-08,
+            "Fidelity(RB)": 0.9991684140399866,
+            "Fidelity error": 0.0008315859600134257
+         }
+      },
+      "q[42]": {
+         "R": {
+            "Gate duration (s)": 1e-08,
+            "Fidelity(RB)": 0.9669147435808552,
+            "Fidelity error": 0.03308525641914484
+         }
+      },
+      "q[43]": {
+         "R": {
+            "Gate duration (s)": 1e-08,
+            "Fidelity(RB)": 0.9992865893967828,
+            "Fidelity error": 0.0007134106032171683
+         }
+      },
+      "q[44]": {
+         "R": {
+            "Gate duration (s)": 1e-08,
+            "Fidelity(RB)": 0.9996165924439212,
+            "Fidelity error": 0.0003834075560787964
+         }
+      },
+      "q[45]": {
+         "R": {
+            "Gate duration (s)": 1e-08,
+            "Fidelity(RB)": 0.9427942461857984,
+            "Fidelity error": 0.057205753814201565
+         }
+      },
+      "q[46]": {
+         "R": {
+            "Gate duration (s)": 1e-08,
+            "Fidelity(RB)": 0.9995262390309628,
+            "Fidelity error": 0.0004737609690371736
+         }
+      },
+      "q[47]": {
+         "R": {
+            "Gate duration (s)": 1e-08,
+            "Fidelity(RB)": 0.9995020929470544,
+            "Fidelity error": 0.000497907052945612
+         }
+      },
+      "q[48]": {
+         "R": {
+            "Gate duration (s)": 1e-08,
+            "Fidelity(RB)": 0.9987047712393872,
+            "Fidelity error": 0.001295228760612832
+         }
+      },
+      "q[49]": {
+         "R": {
+            "Gate duration (s)": 1e-08,
+            "Fidelity(RB)": 0.9993330050000948,
+            "Fidelity error": 0.0006669949999051905
+         }
+      },
+      "q[50]": {
+         "R": {
+            "Gate duration (s)": 1e-08,
+            "Fidelity(RB)": 0.9994971531528818,
+            "Fidelity error": 0.0005028468471182101
+         }
+      },
+      "q[51]": {
+         "R": {
+            "Gate duration (s)": 1e-08,
+            "Fidelity(RB)": 0.9997657386101328,
+            "Fidelity error": 0.00023426138986715195
+         }
+      },
+      "q[52]": {
+         "R": {
+            "Gate duration (s)": 1e-08,
+            "Fidelity(RB)": 0.9997751976919628,
+            "Fidelity error": 0.00022480230803723078
+         }
+      },
+      "q[53]": {
+         "R": {
+            "Gate duration (s)": 1e-08,
+            "Fidelity(RB)": 0.9997484198573569,
+            "Fidelity error": 0.00025158014264314854
+         }
+      }
+   },
+   "Q2Gates(RB)": {
+      "0-1": {
+         "CZ": {
+            "Control": 0,
+            "Target": 1,
+            "Duration (s)": 4.846908846135563e-08,
+            "Fidelity(RB)": 0.9962197664657452,
+            "Fidelity error": 0.0037802335342548288
+         }
+      },
+      "0-4": {
+         "CZ": {
+            "Control": 0,
+            "Target": 4,
+            "Duration (s)": 4.007491470058587e-08,
+            "Fidelity(RB)": 0.9969509264473068,
+            "Fidelity error": 0.0030490735526932378
+         }
+      },
+      "1-0": {
+         "CZ": {
+            "Control": 1,
+            "Target": 0,
+            "Duration (s)": 4.838767785822151e-08,
+            "Fidelity(RB)": 0.9962197664657452,
+            "Fidelity error": 0.0037802335342548288
+         }
+      },
+      "1-5": {
+         "CZ": {
+            "Control": 1,
+            "Target": 5,
+            "Duration (s)": 4.269330367236818e-08,
+            "Fidelity(RB)": 0.9982427574549252,
+            "Fidelity error": 0.0017572425450748108
+         }
+      },
+      "2-3": {
+         "CZ": {
+            "Control": 2,
+            "Target": 3,
+            "Duration (s)": 4.960024664402363e-08,
+            "Fidelity(RB)": 0.9944635810937352,
+            "Fidelity error": 0.005536418906264773
+         }
+      },
+      "2-8": {
+         "CZ": {
+            "Control": 2,
+            "Target": 8,
+            "Duration (s)": 4.956933122349405e-08,
+            "Fidelity(RB)": 0.9872604852278348,
+            "Fidelity error": 0.012739514772165172
+         }
+      },
+      "3-2": {
+         "CZ": {
+            "Control": 3,
+            "Target": 2,
+            "Duration (s)": 4.874285779261748e-08,
+            "Fidelity(RB)": 0.9944635810937352,
+            "Fidelity error": 0.005536418906264773
+         }
+      },
+      "3-4": {
+         "CZ": {
+            "Control": 3,
+            "Target": 4,
+            "Duration (s)": 4.052498954158469e-08,
+            "Fidelity(RB)": 0.9917381687883812,
+            "Fidelity error": 0.00826183121161883
+         }
+      },
+      "3-9": {
+         "CZ": {
+            "Control": 3,
+            "Target": 9,
+            "Duration (s)": 4.534340747841153e-08,
+            "Fidelity(RB)": 0.9986034070205636,
+            "Fidelity error": 0.0013965929794363952
+         }
+      },
+      "4-0": {
+         "CZ": {
+            "Control": 4,
+            "Target": 0,
+            "Duration (s)": 4.910975962449124e-08,
+            "Fidelity(RB)": 0.9969509264473068,
+            "Fidelity error": 0.0030490735526932378
+         }
+      },
+      "4-3": {
+         "CZ": {
+            "Control": 4,
+            "Target": 3,
+            "Duration (s)": 4.87743037815772e-08,
+            "Fidelity(RB)": 0.9917381687883812,
+            "Fidelity error": 0.00826183121161883
+         }
+      },
+      "4-5": {
+         "CZ": {
+            "Control": 4,
+            "Target": 5,
+            "Duration (s)": 4.028379070718152e-08,
+            "Fidelity(RB)": 0.9940779183080648,
+            "Fidelity error": 0.005922081691935199
+         }
+      },
+      "4-10": {
+         "CZ": {
+            "Control": 4,
+            "Target": 10,
+            "Duration (s)": 4.954718655702395e-08,
+            "Fidelity(RB)": 0.9940240029308084,
+            "Fidelity error": 0.0059759970691916076
+         }
+      },
+      "5-1": {
+         "CZ": {
+            "Control": 5,
+            "Target": 1,
+            "Duration (s)": 4.907990619115551e-08,
+            "Fidelity(RB)": 0.9982427574549252,
+            "Fidelity error": 0.0017572425450748108
+         }
+      },
+      "5-4": {
+         "CZ": {
+            "Control": 5,
+            "Target": 4,
+            "Duration (s)": 4.1370833059443035e-08,
+            "Fidelity(RB)": 0.9940779183080648,
+            "Fidelity error": 0.005922081691935199
+         }
+      },
+      "5-6": {
+         "CZ": {
+            "Control": 5,
+            "Target": 6,
+            "Duration (s)": 4.305161522786505e-08,
+            "Fidelity(RB)": 0.9908605499044852,
+            "Fidelity error": 0.009139450095514756
+         }
+      },
+      "5-11": {
+         "CZ": {
+            "Control": 5,
+            "Target": 11,
+            "Duration (s)": 4.3017770577990323e-08,
+            "Fidelity(RB)": 0.99478829164309,
+            "Fidelity error": 0.005211708356909983
+         }
+      },
+      "6-5": {
+         "CZ": {
+            "Control": 6,
+            "Target": 5,
+            "Duration (s)": 4.698080446463596e-08,
+            "Fidelity(RB)": 0.9908605499044852,
+            "Fidelity error": 0.009139450095514756
+         }
+      },
+      "6-12": {
+         "CZ": {
+            "Control": 6,
+            "Target": 12,
+            "Duration (s)": 4.177343035278254e-08,
+            "Fidelity(RB)": 0.993055946038468,
+            "Fidelity error": 0.006944053961531971
+         }
+      },
+      "7-8": {
+         "CZ": {
+            "Control": 7,
+            "Target": 8,
+            "Duration (s)": 4.518864326150753e-08,
+            "Fidelity(RB)": 0.9844818438577404,
+            "Fidelity error": 0.015518156142259598
+         }
+      },
+      "7-15": {
+         "CZ": {
+            "Control": 7,
+            "Target": 15,
+            "Duration (s)": 4.7887727172362834e-08,
+            "Fidelity(RB)": 0.9852162739791698,
+            "Fidelity error": 0.014783726020830223
+         }
+      },
+      "8-2": {
+         "CZ": {
+            "Control": 8,
+            "Target": 2,
+            "Duration (s)": 4.770979971519775e-08,
+            "Fidelity(RB)": 0.9872604852278348,
+            "Fidelity error": 0.012739514772165172
+         }
+      },
+      "8-7": {
+         "CZ": {
+            "Control": 8,
+            "Target": 7,
+            "Duration (s)": 4.206067980594796e-08,
+            "Fidelity(RB)": 0.9844818438577404,
+            "Fidelity error": 0.015518156142259598
+         }
+      },
+      "8-9": {
+         "CZ": {
+            "Control": 8,
+            "Target": 9,
+            "Duration (s)": 4.6022037133872587e-08,
+            "Fidelity(RB)": 0.987397036093074,
+            "Fidelity error": 0.012602963906925946
+         }
+      },
+      "8-16": {
+         "CZ": {
+            "Control": 8,
+            "Target": 16,
+            "Duration (s)": 4.34534892520426e-08,
+            "Fidelity(RB)": 0.990519436041772,
+            "Fidelity error": 0.00948056395822805
+         }
+      },
+      "9-3": {
+         "CZ": {
+            "Control": 9,
+            "Target": 3,
+            "Duration (s)": 4.4995873041932324e-08,
+            "Fidelity(RB)": 0.9986034070205636,
+            "Fidelity error": 0.0013965929794363952
+         }
+      },
+      "9-8": {
+         "CZ": {
+            "Control": 9,
+            "Target": 8,
+            "Duration (s)": 4.3396342434754334e-08,
+            "Fidelity(RB)": 0.987397036093074,
+            "Fidelity error": 0.012602963906925946
+         }
+      },
+      "9-10": {
+         "CZ": {
+            "Control": 9,
+            "Target": 10,
+            "Duration (s)": 4.95018269860534e-08,
+            "Fidelity(RB)": 0.9962029202683452,
+            "Fidelity error": 0.0037970797316547733
+         }
+      },
+      "9-17": {
+         "CZ": {
+            "Control": 9,
+            "Target": 17,
+            "Duration (s)": 4.236809775363118e-08,
+            "Fidelity(RB)": 0.9970402250797972,
+            "Fidelity error": 0.002959774920202829
+         }
+      },
+      "10-4": {
+         "CZ": {
+            "Control": 10,
+            "Target": 4,
+            "Duration (s)": 4.15457051471079e-08,
+            "Fidelity(RB)": 0.9940240029308084,
+            "Fidelity error": 0.0059759970691916076
+         }
+      },
+      "10-9": {
+         "CZ": {
+            "Control": 10,
+            "Target": 9,
+            "Duration (s)": 4.940048073796692e-08,
+            "Fidelity(RB)": 0.9962029202683452,
+            "Fidelity error": 0.0037970797316547733
+         }
+      },
+      "10-11": {
+         "CZ": {
+            "Control": 10,
+            "Target": 11,
+            "Duration (s)": 4.0928688255276065e-08,
+            "Fidelity(RB)": 0.9965066168194092,
+            "Fidelity error": 0.003493383180590781
+         }
+      },
+      "10-18": {
+         "CZ": {
+            "Control": 10,
+            "Target": 18,
+            "Duration (s)": 4.8099405837312026e-08,
+            "Fidelity(RB)": 0.9860245516532586,
+            "Fidelity error": 0.01397544834674136
+         }
+      },
+      "11-5": {
+         "CZ": {
+            "Control": 11,
+            "Target": 5,
+            "Duration (s)": 4.812851394358916e-08,
+            "Fidelity(RB)": 0.99478829164309,
+            "Fidelity error": 0.005211708356909983
+         }
+      },
+      "11-10": {
+         "CZ": {
+            "Control": 11,
+            "Target": 10,
+            "Duration (s)": 4.2603157630415284e-08,
+            "Fidelity(RB)": 0.9965066168194092,
+            "Fidelity error": 0.003493383180590781
+         }
+      },
+      "11-12": {
+         "CZ": {
+            "Control": 11,
+            "Target": 12,
+            "Duration (s)": 4.4574174568338834e-08,
+            "Fidelity(RB)": 0.9696861770694548,
+            "Fidelity error": 0.030313822930545187
+         }
+      },
+      "11-19": {
+         "CZ": {
+            "Control": 11,
+            "Target": 19,
+            "Duration (s)": 4.6446342341782824e-08,
+            "Fidelity(RB)": 0.906050707051795,
+            "Fidelity error": 0.09394929294820498
+         }
+      },
+      "12-6": {
+         "CZ": {
+            "Control": 12,
+            "Target": 6,
+            "Duration (s)": 4.8065125051156036e-08,
+            "Fidelity(RB)": 0.993055946038468,
+            "Fidelity error": 0.006944053961531971
+         }
+      },
+      "12-11": {
+         "CZ": {
+            "Control": 12,
+            "Target": 11,
+            "Duration (s)": 4.929672685027304e-08,
+            "Fidelity(RB)": 0.9696861770694548,
+            "Fidelity error": 0.030313822930545187
+         }
+      },
+      "12-13": {
+         "CZ": {
+            "Control": 12,
+            "Target": 13,
+            "Duration (s)": 4.2675037986409385e-08,
+            "Fidelity(RB)": 0.9973981132051476,
+            "Fidelity error": 0.002601886794852404
+         }
+      },
+      "12-20": {
+         "CZ": {
+            "Control": 12,
+            "Target": 20,
+            "Duration (s)": 4.656391622539418e-08,
+            "Fidelity(RB)": 0.9846472976355396,
+            "Fidelity error": 0.015352702364460402
+         }
+      },
+      "13-12": {
+         "CZ": {
+            "Control": 13,
+            "Target": 12,
+            "Duration (s)": 4.7596723476594014e-08,
+            "Fidelity(RB)": 0.9973981132051476,
+            "Fidelity error": 0.002601886794852404
+         }
+      },
+      "13-21": {
+         "CZ": {
+            "Control": 13,
+            "Target": 21,
+            "Duration (s)": 4.269585503819448e-08,
+            "Fidelity(RB)": 0.9850636275811802,
+            "Fidelity error": 0.014936372418819843
+         }
+      },
+      "14-15": {
+         "CZ": {
+            "Control": 14,
+            "Target": 15,
+            "Duration (s)": 4.9906762245601036e-08,
+            "Fidelity(RB)": 0.9910625303220872,
+            "Fidelity error": 0.008937469677912757
+         }
+      },
+      "14-22": {
+         "CZ": {
+            "Control": 14,
+            "Target": 22,
+            "Duration (s)": 4.699387289571796e-08,
+            "Fidelity(RB)": 0.9528953072366037,
+            "Fidelity error": 0.04710469276339635
+         }
+      },
+      "15-7": {
+         "CZ": {
+            "Control": 15,
+            "Target": 7,
+            "Duration (s)": 4.03081402172661e-08,
+            "Fidelity(RB)": 0.9852162739791698,
+            "Fidelity error": 0.014783726020830223
+         }
+      },
+      "15-14": {
+         "CZ": {
+            "Control": 15,
+            "Target": 14,
+            "Duration (s)": 4.037353952710616e-08,
+            "Fidelity(RB)": 0.9910625303220872,
+            "Fidelity error": 0.008937469677912757
+         }
+      },
+      "15-16": {
+         "CZ": {
+            "Control": 15,
+            "Target": 16,
+            "Duration (s)": 4.5043762779449856e-08,
+            "Fidelity(RB)": 0.9850916605793136,
+            "Fidelity error": 0.014908339420686367
+         }
+      },
+      "15-23": {
+         "CZ": {
+            "Control": 15,
+            "Target": 23,
+            "Duration (s)": 4.1640032237419614e-08,
+            "Fidelity(RB)": 0.9907021752786964,
+            "Fidelity error": 0.009297824721303583
+         }
+      },
+      "16-8": {
+         "CZ": {
+            "Control": 16,
+            "Target": 8,
+            "Duration (s)": 4.702658949048325e-08,
+            "Fidelity(RB)": 0.990519436041772,
+            "Fidelity error": 0.00948056395822805
+         }
+      },
+      "16-15": {
+         "CZ": {
+            "Control": 16,
+            "Target": 15,
+            "Duration (s)": 4.653141803372555e-08,
+            "Fidelity(RB)": 0.9850916605793136,
+            "Fidelity error": 0.014908339420686367
+         }
+      },
+      "16-17": {
+         "CZ": {
+            "Control": 16,
+            "Target": 17,
+            "Duration (s)": 4.638280116674457e-08,
+            "Fidelity(RB)": 0.9912323239987764,
+            "Fidelity error": 0.008767676001223634
+         }
+      },
+      "16-24": {
+         "CZ": {
+            "Control": 16,
+            "Target": 24,
+            "Duration (s)": 4.5845118105654406e-08,
+            "Fidelity(RB)": 0.98602985112963,
+            "Fidelity error": 0.013970148870369958
+         }
+      },
+      "17-9": {
+         "CZ": {
+            "Control": 17,
+            "Target": 9,
+            "Duration (s)": 4.766480932791796e-08,
+            "Fidelity(RB)": 0.9970402250797972,
+            "Fidelity error": 0.002959774920202829
+         }
+      },
+      "17-16": {
+         "CZ": {
+            "Control": 17,
+            "Target": 16,
+            "Duration (s)": 4.674697198426907e-08,
+            "Fidelity(RB)": 0.9912323239987764,
+            "Fidelity error": 0.008767676001223634
+         }
+      },
+      "17-18": {
+         "CZ": {
+            "Control": 17,
+            "Target": 18,
+            "Duration (s)": 4.479587854337537e-08,
+            "Fidelity(RB)": 0.9822594097639704,
+            "Fidelity error": 0.017740590236029585
+         }
+      },
+      "17-25": {
+         "CZ": {
+            "Control": 17,
+            "Target": 25,
+            "Duration (s)": 4.4728269253474065e-08,
+            "Fidelity(RB)": 0.991198232268259,
+            "Fidelity error": 0.008801767731741017
+         }
+      },
+      "18-10": {
+         "CZ": {
+            "Control": 18,
+            "Target": 10,
+            "Duration (s)": 4.157169584784018e-08,
+            "Fidelity(RB)": 0.9860245516532586,
+            "Fidelity error": 0.01397544834674136
+         }
+      },
+      "18-17": {
+         "CZ": {
+            "Control": 18,
+            "Target": 17,
+            "Duration (s)": 4.400511865529489e-08,
+            "Fidelity(RB)": 0.9822594097639704,
+            "Fidelity error": 0.017740590236029585
+         }
+      },
+      "18-19": {
+         "CZ": {
+            "Control": 18,
+            "Target": 19,
+            "Duration (s)": 4.293781329412238e-08,
+            "Fidelity(RB)": 0.9787573679292976,
+            "Fidelity error": 0.021242632070702427
+         }
+      },
+      "18-26": {
+         "CZ": {
+            "Control": 18,
+            "Target": 26,
+            "Duration (s)": 4.3966466351941383e-08,
+            "Fidelity(RB)": 0.9879883311384118,
+            "Fidelity error": 0.01201166886158822
+         }
+      },
+      "19-11": {
+         "CZ": {
+            "Control": 19,
+            "Target": 11,
+            "Duration (s)": 4.5564325605562156e-08,
+            "Fidelity(RB)": 0.906050707051795,
+            "Fidelity error": 0.09394929294820498
+         }
+      },
+      "19-18": {
+         "CZ": {
+            "Control": 19,
+            "Target": 18,
+            "Duration (s)": 4.9459701027837984e-08,
+            "Fidelity(RB)": 0.9787573679292976,
+            "Fidelity error": 0.021242632070702427
+         }
+      },
+      "19-20": {
+         "CZ": {
+            "Control": 19,
+            "Target": 20,
+            "Duration (s)": 4.810958325998168e-08,
+            "Fidelity(RB)": 0.9939344873003412,
+            "Fidelity error": 0.006065512699658826
+         }
+      },
+      "19-27": {
+         "CZ": {
+            "Control": 19,
+            "Target": 27,
+            "Duration (s)": 4.144245721601908e-08,
+            "Fidelity(RB)": 0.8413699799891666,
+            "Fidelity error": 0.15863002001083337
+         }
+      },
+      "20-12": {
+         "CZ": {
+            "Control": 20,
+            "Target": 12,
+            "Duration (s)": 4.64104303115169e-08,
+            "Fidelity(RB)": 0.9846472976355396,
+            "Fidelity error": 0.015352702364460402
+         }
+      },
+      "20-19": {
+         "CZ": {
+            "Control": 20,
+            "Target": 19,
+            "Duration (s)": 4.682751421518992e-08,
+            "Fidelity(RB)": 0.9939344873003412,
+            "Fidelity error": 0.006065512699658826
+         }
+      },
+      "20-21": {
+         "CZ": {
+            "Control": 20,
+            "Target": 21,
+            "Duration (s)": 4.001706374199986e-08,
+            "Fidelity(RB)": 0.9919628881454432,
+            "Fidelity error": 0.0080371118545568
+         }
+      },
+      "20-28": {
+         "CZ": {
+            "Control": 20,
+            "Target": 28,
+            "Duration (s)": 4.925346219129328e-08,
+            "Fidelity(RB)": 0.9742892690624542,
+            "Fidelity error": 0.025710730937545834
+         }
+      },
+      "21-13": {
+         "CZ": {
+            "Control": 21,
+            "Target": 13,
+            "Duration (s)": 4.579002686187366e-08,
+            "Fidelity(RB)": 0.9850636275811802,
+            "Fidelity error": 0.014936372418819843
+         }
+      },
+      "21-20": {
+         "CZ": {
+            "Control": 21,
+            "Target": 20,
+            "Duration (s)": 4.3252852050291274e-08,
+            "Fidelity(RB)": 0.9919628881454432,
+            "Fidelity error": 0.0080371118545568
+         }
+      },
+      "21-29": {
+         "CZ": {
+            "Control": 21,
+            "Target": 29,
+            "Duration (s)": 4.3495923019636923e-08,
+            "Fidelity(RB)": 0.9933396440056292,
+            "Fidelity error": 0.006660355994370759
+         }
+      },
+      "22-14": {
+         "CZ": {
+            "Control": 22,
+            "Target": 14,
+            "Duration (s)": 4.932825646839804e-08,
+            "Fidelity(RB)": 0.9528953072366037,
+            "Fidelity error": 0.04710469276339635
+         }
+      },
+      "22-23": {
+         "CZ": {
+            "Control": 22,
+            "Target": 23,
+            "Duration (s)": 4.2767425293162505e-08,
+            "Fidelity(RB)": 0.9936452032398704,
+            "Fidelity error": 0.006354796760129622
+         }
+      },
+      "23-15": {
+         "CZ": {
+            "Control": 23,
+            "Target": 15,
+            "Duration (s)": 4.557330237441468e-08,
+            "Fidelity(RB)": 0.9907021752786964,
+            "Fidelity error": 0.009297824721303583
+         }
+      },
+      "23-22": {
+         "CZ": {
+            "Control": 23,
+            "Target": 22,
+            "Duration (s)": 4.1137389145915105e-08,
+            "Fidelity(RB)": 0.9936452032398704,
+            "Fidelity error": 0.006354796760129622
+         }
+      },
+      "23-24": {
+         "CZ": {
+            "Control": 23,
+            "Target": 24,
+            "Duration (s)": 4.307917162794235e-08,
+            "Fidelity(RB)": 0.997297875070128,
+            "Fidelity error": 0.002702124929871985
+         }
+      },
+      "24-16": {
+         "CZ": {
+            "Control": 24,
+            "Target": 16,
+            "Duration (s)": 4.1746899184029185e-08,
+            "Fidelity(RB)": 0.98602985112963,
+            "Fidelity error": 0.013970148870369958
+         }
+      },
+      "24-23": {
+         "CZ": {
+            "Control": 24,
+            "Target": 23,
+            "Duration (s)": 4.165320704732401e-08,
+            "Fidelity(RB)": 0.997297875070128,
+            "Fidelity error": 0.002702124929871985
+         }
+      },
+      "24-25": {
+         "CZ": {
+            "Control": 24,
+            "Target": 25,
+            "Duration (s)": 4.824138516524829e-08,
+            "Fidelity(RB)": 0.9951999865742424,
+            "Fidelity error": 0.004800013425757643
+         }
+      },
+      "24-32": {
+         "CZ": {
+            "Control": 24,
+            "Target": 32,
+            "Duration (s)": 4.966453535692139e-08,
+            "Fidelity(RB)": 0.9921294952720942,
+            "Fidelity error": 0.007870504727905847
+         }
+      },
+      "25-17": {
+         "CZ": {
+            "Control": 25,
+            "Target": 17,
+            "Duration (s)": 4.377347440772596e-08,
+            "Fidelity(RB)": 0.991198232268259,
+            "Fidelity error": 0.008801767731741017
+         }
+      },
+      "25-24": {
+         "CZ": {
+            "Control": 25,
+            "Target": 24,
+            "Duration (s)": 4.257150608091606e-08,
+            "Fidelity(RB)": 0.9951999865742424,
+            "Fidelity error": 0.004800013425757643
+         }
+      },
+      "25-26": {
+         "CZ": {
+            "Control": 25,
+            "Target": 26,
+            "Duration (s)": 4.5152842321063044e-08,
+            "Fidelity(RB)": 0.9982372055220536,
+            "Fidelity error": 0.0017627944779463611
+         }
+      },
+      "25-33": {
+         "CZ": {
+            "Control": 25,
+            "Target": 33,
+            "Duration (s)": 4.2956789156425076e-08,
+            "Fidelity(RB)": 0.9948154074507448,
+            "Fidelity error": 0.005184592549255185
+         }
+      },
+      "26-18": {
+         "CZ": {
+            "Control": 26,
+            "Target": 18,
+            "Duration (s)": 4.2018967725432864e-08,
+            "Fidelity(RB)": 0.9879883311384118,
+            "Fidelity error": 0.01201166886158822
+         }
+      },
+      "26-25": {
+         "CZ": {
+            "Control": 26,
+            "Target": 25,
+            "Duration (s)": 4.4345553957576906e-08,
+            "Fidelity(RB)": 0.9982372055220536,
+            "Fidelity error": 0.0017627944779463611
+         }
+      },
+      "26-34": {
+         "CZ": {
+            "Control": 26,
+            "Target": 34,
+            "Duration (s)": 4.601463449561051e-08,
+            "Fidelity(RB)": 0.9893997062401728,
+            "Fidelity error": 0.010600293759827184
+         }
+      },
+      "27-19": {
+         "CZ": {
+            "Control": 27,
+            "Target": 19,
+            "Duration (s)": 4.9373070846962244e-08,
+            "Fidelity(RB)": 0.8413699799891666,
+            "Fidelity error": 0.15863002001083337
+         }
+      },
+      "28-20": {
+         "CZ": {
+            "Control": 28,
+            "Target": 20,
+            "Duration (s)": 4.624505990483461e-08,
+            "Fidelity(RB)": 0.9742892690624542,
+            "Fidelity error": 0.025710730937545834
+         }
+      },
+      "28-29": {
+         "CZ": {
+            "Control": 28,
+            "Target": 29,
+            "Duration (s)": 4.9053601689290053e-08,
+            "Fidelity(RB)": 0.9965329688845004,
+            "Fidelity error": 0.003467031115499619
+         }
+      },
+      "28-36": {
+         "CZ": {
+            "Control": 28,
+            "Target": 36,
+            "Duration (s)": 4.5410881855511304e-08,
+            "Fidelity(RB)": 0.988025997021014,
+            "Fidelity error": 0.011974002978985987
+         }
+      },
+      "29-21": {
+         "CZ": {
+            "Control": 29,
+            "Target": 21,
+            "Duration (s)": 4.341707792750454e-08,
+            "Fidelity(RB)": 0.9933396440056292,
+            "Fidelity error": 0.006660355994370759
+         }
+      },
+      "29-28": {
+         "CZ": {
+            "Control": 29,
+            "Target": 28,
+            "Duration (s)": 4.5880174661560314e-08,
+            "Fidelity(RB)": 0.9965329688845004,
+            "Fidelity error": 0.003467031115499619
+         }
+      },
+      "29-30": {
+         "CZ": {
+            "Control": 29,
+            "Target": 30,
+            "Duration (s)": 4.564179831963823e-08,
+            "Fidelity(RB)": 0.9886199361771676,
+            "Fidelity error": 0.01138006382283241
+         }
+      },
+      "29-37": {
+         "CZ": {
+            "Control": 29,
+            "Target": 37,
+            "Duration (s)": 4.070773885238857e-08,
+            "Fidelity(RB)": 0.9869741344025562,
+            "Fidelity error": 0.013025865597443786
+         }
+      },
+      "30-29": {
+         "CZ": {
+            "Control": 30,
+            "Target": 29,
+            "Duration (s)": 4.3310913731348415e-08,
+            "Fidelity(RB)": 0.9886199361771676,
+            "Fidelity error": 0.01138006382283241
+         }
+      },
+      "30-38": {
+         "CZ": {
+            "Control": 30,
+            "Target": 38,
+            "Duration (s)": 4.0146187804869094e-08,
+            "Fidelity(RB)": 0.9951929330654712,
+            "Fidelity error": 0.004807066934528814
+         }
+      },
+      "31-32": {
+         "CZ": {
+            "Control": 31,
+            "Target": 32,
+            "Duration (s)": 4.162534292623262e-08,
+            "Fidelity(RB)": 0.9946996284091476,
+            "Fidelity error": 0.005300371590852393
+         }
+      },
+      "31-39": {
+         "CZ": {
+            "Control": 31,
+            "Target": 39,
+            "Duration (s)": 4.5005177947605224e-08,
+            "Fidelity(RB)": 0.9902782546800164,
+            "Fidelity error": 0.009721745319983599
+         }
+      },
+      "32-24": {
+         "CZ": {
+            "Control": 32,
+            "Target": 24,
+            "Duration (s)": 4.4407325991753525e-08,
+            "Fidelity(RB)": 0.9921294952720942,
+            "Fidelity error": 0.007870504727905847
+         }
+      },
+      "32-31": {
+         "CZ": {
+            "Control": 32,
+            "Target": 31,
+            "Duration (s)": 4.499416028596056e-08,
+            "Fidelity(RB)": 0.9946996284091476,
+            "Fidelity error": 0.005300371590852393
+         }
+      },
+      "32-33": {
+         "CZ": {
+            "Control": 32,
+            "Target": 33,
+            "Duration (s)": 4.685270090235391e-08,
+            "Fidelity(RB)": 0.99494965727187,
+            "Fidelity error": 0.005050342728129986
+         }
+      },
+      "32-40": {
+         "CZ": {
+            "Control": 32,
+            "Target": 40,
+            "Duration (s)": 4.508101925779792e-08,
+            "Fidelity(RB)": 0.99276736019401,
+            "Fidelity error": 0.007232639805989982
+         }
+      },
+      "33-25": {
+         "CZ": {
+            "Control": 33,
+            "Target": 25,
+            "Duration (s)": 4.814741160257697e-08,
+            "Fidelity(RB)": 0.9948154074507448,
+            "Fidelity error": 0.005184592549255185
+         }
+      },
+      "33-32": {
+         "CZ": {
+            "Control": 33,
+            "Target": 32,
+            "Duration (s)": 4.4220368662398565e-08,
+            "Fidelity(RB)": 0.99494965727187,
+            "Fidelity error": 0.005050342728129986
+         }
+      },
+      "33-34": {
+         "CZ": {
+            "Control": 33,
+            "Target": 34,
+            "Duration (s)": 4.428910366012636e-08,
+            "Fidelity(RB)": 0.9970345429058444,
+            "Fidelity error": 0.0029654570941556324
+         }
+      },
+      "33-41": {
+         "CZ": {
+            "Control": 33,
+            "Target": 41,
+            "Duration (s)": 4.316986026656811e-08,
+            "Fidelity(RB)": 0.9972298594626224,
+            "Fidelity error": 0.0027701405373775634
+         }
+      },
+      "34-26": {
+         "CZ": {
+            "Control": 34,
+            "Target": 26,
+            "Duration (s)": 4.088928829990662e-08,
+            "Fidelity(RB)": 0.9893997062401728,
+            "Fidelity error": 0.010600293759827184
+         }
+      },
+      "34-33": {
+         "CZ": {
+            "Control": 34,
+            "Target": 33,
+            "Duration (s)": 4.682796290722868e-08,
+            "Fidelity(RB)": 0.9970345429058444,
+            "Fidelity error": 0.0029654570941556324
+         }
+      },
+      "34-35": {
+         "CZ": {
+            "Control": 34,
+            "Target": 35,
+            "Duration (s)": 4.814284360033018e-08,
+            "Fidelity(RB)": 0.9927749656074424,
+            "Fidelity error": 0.007225034392557617
+         }
+      },
+      "35-34": {
+         "CZ": {
+            "Control": 35,
+            "Target": 34,
+            "Duration (s)": 4.1945663281467664e-08,
+            "Fidelity(RB)": 0.9927749656074424,
+            "Fidelity error": 0.007225034392557617
+         }
+      },
+      "35-36": {
+         "CZ": {
+            "Control": 35,
+            "Target": 36,
+            "Duration (s)": 4.9906604238823697e-08,
+            "Fidelity(RB)": 0.9905752697812488,
+            "Fidelity error": 0.009424730218751232
+         }
+      },
+      "35-43": {
+         "CZ": {
+            "Control": 35,
+            "Target": 43,
+            "Duration (s)": 4.5150341755872585e-08,
+            "Fidelity(RB)": 0.9880179373202836,
+            "Fidelity error": 0.011982062679716354
+         }
+      },
+      "36-28": {
+         "CZ": {
+            "Control": 36,
+            "Target": 28,
+            "Duration (s)": 4.4658985590083096e-08,
+            "Fidelity(RB)": 0.988025997021014,
+            "Fidelity error": 0.011974002978985987
+         }
+      },
+      "36-35": {
+         "CZ": {
+            "Control": 36,
+            "Target": 35,
+            "Duration (s)": 4.5156525027411266e-08,
+            "Fidelity(RB)": 0.9905752697812488,
+            "Fidelity error": 0.009424730218751232
+         }
+      },
+      "36-37": {
+         "CZ": {
+            "Control": 36,
+            "Target": 37,
+            "Duration (s)": 4.432772378559717e-08,
+            "Fidelity(RB)": 0.9887403374173876,
+            "Fidelity error": 0.01125966258261235
+         }
+      },
+      "36-44": {
+         "CZ": {
+            "Control": 36,
+            "Target": 44,
+            "Duration (s)": 4.833889294151232e-08,
+            "Fidelity(RB)": 0.9960572940308918,
+            "Fidelity error": 0.003942705969108173
+         }
+      },
+      "37-29": {
+         "CZ": {
+            "Control": 37,
+            "Target": 29,
+            "Duration (s)": 4.4466706642559474e-08,
+            "Fidelity(RB)": 0.9869741344025562,
+            "Fidelity error": 0.013025865597443786
+         }
+      },
+      "37-36": {
+         "CZ": {
+            "Control": 37,
+            "Target": 36,
+            "Duration (s)": 4.217033692001636e-08,
+            "Fidelity(RB)": 0.9887403374173876,
+            "Fidelity error": 0.01125966258261235
+         }
+      },
+      "37-38": {
+         "CZ": {
+            "Control": 37,
+            "Target": 38,
+            "Duration (s)": 4.660707032675742e-08,
+            "Fidelity(RB)": 0.9807756970708548,
+            "Fidelity error": 0.01922430292914523
+         }
+      },
+      "37-45": {
+         "CZ": {
+            "Control": 37,
+            "Target": 45,
+            "Duration (s)": 4.3337580124939146e-08,
+            "Fidelity(RB)": 0.9142013327180936,
+            "Fidelity error": 0.08579866728190644
+         }
+      },
+      "38-30": {
+         "CZ": {
+            "Control": 38,
+            "Target": 30,
+            "Duration (s)": 4.486751540604758e-08,
+            "Fidelity(RB)": 0.9951929330654712,
+            "Fidelity error": 0.004807066934528814
+         }
+      },
+      "38-37": {
+         "CZ": {
+            "Control": 38,
+            "Target": 37,
+            "Duration (s)": 4.103710822961566e-08,
+            "Fidelity(RB)": 0.9807756970708548,
+            "Fidelity error": 0.01922430292914523
+         }
+      },
+      "39-31": {
+         "CZ": {
+            "Control": 39,
+            "Target": 31,
+            "Duration (s)": 4.81853154895866e-08,
+            "Fidelity(RB)": 0.9902782546800164,
+            "Fidelity error": 0.009721745319983599
+         }
+      },
+      "39-40": {
+         "CZ": {
+            "Control": 39,
+            "Target": 40,
+            "Duration (s)": 4.394990722078242e-08,
+            "Fidelity(RB)": 0.98487572783122,
+            "Fidelity error": 0.015124272168779984
+         }
+      },
+      "40-32": {
+         "CZ": {
+            "Control": 40,
+            "Target": 32,
+            "Duration (s)": 4.019299566309717e-08,
+            "Fidelity(RB)": 0.99276736019401,
+            "Fidelity error": 0.007232639805989982
+         }
+      },
+      "40-39": {
+         "CZ": {
+            "Control": 40,
+            "Target": 39,
+            "Duration (s)": 4.073326293231598e-08,
+            "Fidelity(RB)": 0.98487572783122,
+            "Fidelity error": 0.015124272168779984
+         }
+      },
+      "40-41": {
+         "CZ": {
+            "Control": 40,
+            "Target": 41,
+            "Duration (s)": 4.5892297370920555e-08,
+            "Fidelity(RB)": 0.9906897517275683,
+            "Fidelity error": 0.009310248272431654
+         }
+      },
+      "40-46": {
+         "CZ": {
+            "Control": 40,
+            "Target": 46,
+            "Duration (s)": 4.720127979841006e-08,
+            "Fidelity(RB)": 0.9929852348795668,
+            "Fidelity error": 0.007014765120433197
+         }
+      },
+      "41-33": {
+         "CZ": {
+            "Control": 41,
+            "Target": 33,
+            "Duration (s)": 4.945051070010916e-08,
+            "Fidelity(RB)": 0.9972298594626224,
+            "Fidelity error": 0.0027701405373775634
+         }
+      },
+      "41-40": {
+         "CZ": {
+            "Control": 41,
+            "Target": 40,
+            "Duration (s)": 4.5482450583548587e-08,
+            "Fidelity(RB)": 0.9906897517275683,
+            "Fidelity error": 0.009310248272431654
+         }
+      },
+      "41-47": {
+         "CZ": {
+            "Control": 41,
+            "Target": 47,
+            "Duration (s)": 4.1144129696886874e-08,
+            "Fidelity(RB)": 0.9969493704840976,
+            "Fidelity error": 0.0030506295159024033
+         }
+      },
+      "43-35": {
+         "CZ": {
+            "Control": 43,
+            "Target": 35,
+            "Duration (s)": 4.702415476897162e-08,
+            "Fidelity(RB)": 0.9880179373202836,
+            "Fidelity error": 0.011982062679716354
+         }
+      },
+      "43-44": {
+         "CZ": {
+            "Control": 43,
+            "Target": 44,
+            "Duration (s)": 4.659843191715288e-08,
+            "Fidelity(RB)": 0.9968044010841832,
+            "Fidelity error": 0.0031955989158167775
+         }
+      },
+      "43-49": {
+         "CZ": {
+            "Control": 43,
+            "Target": 49,
+            "Duration (s)": 4.249152121361209e-08,
+            "Fidelity(RB)": 0.9965393314554196,
+            "Fidelity error": 0.003460668544580381
+         }
+      },
+      "44-36": {
+         "CZ": {
+            "Control": 44,
+            "Target": 36,
+            "Duration (s)": 4.154551400089043e-08,
+            "Fidelity(RB)": 0.9960572940308918,
+            "Fidelity error": 0.003942705969108173
+         }
+      },
+      "44-43": {
+         "CZ": {
+            "Control": 44,
+            "Target": 43,
+            "Duration (s)": 4.668310511666738e-08,
+            "Fidelity(RB)": 0.9968044010841832,
+            "Fidelity error": 0.0031955989158167775
+         }
+      },
+      "44-45": {
+         "CZ": {
+            "Control": 44,
+            "Target": 45,
+            "Duration (s)": 4.995677950156127e-08,
+            "Fidelity(RB)": 0.8762635713461772,
+            "Fidelity error": 0.12373642865382284
+         }
+      },
+      "44-50": {
+         "CZ": {
+            "Control": 44,
+            "Target": 50,
+            "Duration (s)": 4.154846495747016e-08,
+            "Fidelity(RB)": 0.9957688278893956,
+            "Fidelity error": 0.00423117211060442
+         }
+      },
+      "45-37": {
+         "CZ": {
+            "Control": 45,
+            "Target": 37,
+            "Duration (s)": 4.130932860434595e-08,
+            "Fidelity(RB)": 0.9142013327180936,
+            "Fidelity error": 0.08579866728190644
+         }
+      },
+      "45-44": {
+         "CZ": {
+            "Control": 45,
+            "Target": 44,
+            "Duration (s)": 4.2986194989199196e-08,
+            "Fidelity(RB)": 0.8762635713461772,
+            "Fidelity error": 0.12373642865382284
+         }
+      },
+      "46-40": {
+         "CZ": {
+            "Control": 46,
+            "Target": 40,
+            "Duration (s)": 4.793562395773752e-08,
+            "Fidelity(RB)": 0.9929852348795668,
+            "Fidelity error": 0.007014765120433197
+         }
+      },
+      "46-47": {
+         "CZ": {
+            "Control": 46,
+            "Target": 47,
+            "Duration (s)": 4.587509515869159e-08,
+            "Fidelity(RB)": 0.9982593568169936,
+            "Fidelity error": 0.001740643183006374
+         }
+      },
+      "47-41": {
+         "CZ": {
+            "Control": 47,
+            "Target": 41,
+            "Duration (s)": 4.183090647409932e-08,
+            "Fidelity(RB)": 0.9969493704840976,
+            "Fidelity error": 0.0030506295159024033
+         }
+      },
+      "47-46": {
+         "CZ": {
+            "Control": 47,
+            "Target": 46,
+            "Duration (s)": 4.71623663482914e-08,
+            "Fidelity(RB)": 0.9982593568169936,
+            "Fidelity error": 0.001740643183006374
+         }
+      },
+      "47-48": {
+         "CZ": {
+            "Control": 47,
+            "Target": 48,
+            "Duration (s)": 4.4405550899542653e-08,
+            "Fidelity(RB)": 0.9862017447591864,
+            "Fidelity error": 0.013798255240813573
+         }
+      },
+      "47-51": {
+         "CZ": {
+            "Control": 47,
+            "Target": 51,
+            "Duration (s)": 4.782890289522403e-08,
+            "Fidelity(RB)": 0.985327912488476,
+            "Fidelity error": 0.014672087511524046
+         }
+      },
+      "48-47": {
+         "CZ": {
+            "Control": 48,
+            "Target": 47,
+            "Duration (s)": 4.776887040514509e-08,
+            "Fidelity(RB)": 0.9862017447591864,
+            "Fidelity error": 0.013798255240813573
+         }
+      },
+      "48-52": {
+         "CZ": {
+            "Control": 48,
+            "Target": 52,
+            "Duration (s)": 4.54903067255345e-08,
+            "Fidelity(RB)": 0.9973169606509988,
+            "Fidelity error": 0.0026830393490011595
+         }
+      },
+      "49-43": {
+         "CZ": {
+            "Control": 49,
+            "Target": 43,
+            "Duration (s)": 4.9335154980423465e-08,
+            "Fidelity(RB)": 0.9965393314554196,
+            "Fidelity error": 0.003460668544580381
+         }
+      },
+      "49-50": {
+         "CZ": {
+            "Control": 49,
+            "Target": 50,
+            "Duration (s)": 4.9489909622021916e-08,
+            "Fidelity(RB)": 0.9957049687184988,
+            "Fidelity error": 0.004295031281501216
+         }
+      },
+      "50-44": {
+         "CZ": {
+            "Control": 50,
+            "Target": 44,
+            "Duration (s)": 4.8404791651944926e-08,
+            "Fidelity(RB)": 0.9957688278893956,
+            "Fidelity error": 0.00423117211060442
+         }
+      },
+      "50-49": {
+         "CZ": {
+            "Control": 50,
+            "Target": 49,
+            "Duration (s)": 4.2432857356120594e-08,
+            "Fidelity(RB)": 0.9957049687184988,
+            "Fidelity error": 0.004295031281501216
+         }
+      },
+      "51-47": {
+         "CZ": {
+            "Control": 51,
+            "Target": 47,
+            "Duration (s)": 4.470840125308845e-08,
+            "Fidelity(RB)": 0.985327912488476,
+            "Fidelity error": 0.014672087511524046
+         }
+      },
+      "51-52": {
+         "CZ": {
+            "Control": 51,
+            "Target": 52,
+            "Duration (s)": 4.53231378363543e-08,
+            "Fidelity(RB)": 0.9932060405571334,
+            "Fidelity error": 0.006793959442866648
+         }
+      },
+      "52-48": {
+         "CZ": {
+            "Control": 52,
+            "Target": 48,
+            "Duration (s)": 4.773325204483307e-08,
+            "Fidelity(RB)": 0.9973169606509988,
+            "Fidelity error": 0.0026830393490011595
+         }
+      },
+      "52-51": {
+         "CZ": {
+            "Control": 52,
+            "Target": 51,
+            "Duration (s)": 4.139938681407645e-08,
+            "Fidelity(RB)": 0.9932060405571334,
+            "Fidelity error": 0.006793959442866648
+         }
+      },
+      "52-53": {
+         "CZ": {
+            "Control": 52,
+            "Target": 53,
+            "Duration (s)": 4.7367248559326755e-08,
+            "Fidelity(RB)": 0.9984528727274612,
+            "Fidelity error": 0.0015471272725388063
+         }
+      },
+      "53-52": {
+         "CZ": {
+            "Control": 53,
+            "Target": 52,
+            "Duration (s)": 4.207119002727468e-08,
+            "Fidelity(RB)": 0.9984528727274612,
+            "Fidelity error": 0.0015471272725388063
+         }
+      }
+   }
+}
